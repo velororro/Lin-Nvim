@@ -12,3 +12,5 @@ require("config.lazy")
 require("config.keymaps")
 -- winbar
 require("config.winbar")
+-- diagnostics
+require("config.diagnostics")
