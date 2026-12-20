@@ -2,10 +2,10 @@ return {
     {
         "sekke276/dark_flat.nvim",
         lazy = false,
-        priority = 1000,
+        priority = 0,
         config = function()
             -- load colorscheme here
-            vim.cmd([[colorscheme dark_flat]])
+            --vim.cmd([[colorscheme dark_flat]])
         end,
     },
 }
